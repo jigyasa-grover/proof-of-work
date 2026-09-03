@@ -1,0 +1,84 @@
+/* ── Design Tokens — Exact cover.png Palette (Warm Ivory Canvas & Deep Forest Pine) ── */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* ── Typography ── */
+  --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', 'SF Mono', monospace;
+
+  /* ── Exact cover.png Color System ── */
+  --bg-root:       #F6F5EA;  /* Warm ivory paper canvas sampled directly from cover.png */
+  --bg-surface:    #FFFFFF;  /* Crisp white card surface */
+  --bg-card:       #FFFFFF;
+  --bg-elevated:   #EFEFE2;  /* Elevated warm stone for footer & containers */
+  --bg-hover:      #E8E7D9;
+  --bg-glass:      rgba(246, 245, 234, 0.92);
+  --bg-terminal:   #0A160F;  /* Deep forest spruce obsidian for code terminal */
+
+  /* ── Borders & Grids sampled from cover.png ── */
+  --grid-line:      rgba(37, 60, 42, 0.055); /* Exact quad paper grid lines #DFDED5 */
+  --border-subtle:  rgba(37, 60, 42, 0.08);
+  --border-default: rgba(37, 60, 42, 0.14);
+  --border-strong:  rgba(37, 60, 42, 0.28);
+  --border-focus:   #253C2A;
+
+  /* ── High Contrast Text System (Deep Forest Pine Ink sampled from cover.png) ── */
+  --text-primary:   #1E3523;  /* Darkest pine ink (title and brush script) */
+  --text-secondary: #334C3A;  /* High-legibility deep forest body text */
+  --text-muted:     #5E7566;  /* Botanical sage slate for labels and timestamps */
+
+  /* ── Exact Accent System from cover.png ── */
+  --accent:         #253C2A;  /* Exact cover.png title and signature deep pine */
+  --accent-light:   #3E6B48;  /* Spruce leaf green */
+  --accent-sage:    #9AA982;  /* Exact washi tape sage sampled from cover.png */
+  --accent-star:    #2A422F;  /* Exact 4-point star color from cover.png */
+  --accent-glow:    rgba(37, 60, 42, 0.06);
+  --accent-border:  rgba(37, 60, 42, 0.22);
+
+  /* ── Botanical & Functional System Tones ── */
+  --pine-deep:      #1E3523;
+  --pine-medium:    #2E5339;
+  --spruce:         #3E6B48;
+  --sage-tape:      #9AA982;
+  --sage-muted:     #EBF1E8;
+  --sage-border:    #B5C7B0;
+
+  --red:            #A82828;
+  --red-muted:      #FDF2F2;
+  --red-border:     #FCA5A5;
+
+  --amber:          #925B0E;
+  --amber-muted:    #FEF9EB;
+  --amber-border:   #FDE68A;
+
+  --cyan:           #155E75;
+  --cyan-muted:     #F0F9FF;
+  --cyan-border:    #BAE6FD;
+
+  /* ── Gradients ── */
+  --gradient-accent:  linear-gradient(135deg, #1E3523 0%, #253C2A 50%, #3E6B48 100%);
+  --gradient-glow:    radial-gradient(900px circle at var(--mx, 50%) var(--my, 50%), rgba(37, 60, 42, 0.04), transparent 70%);
+  --gradient-card:    linear-gradient(180deg, #FFFFFF 0%, #FAF9F3 100%);
+  --gradient-hero:    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(154, 169, 130, 0.12), transparent);
+
+  /* ── Shadows ── */
+  --shadow-sm:   0 1px 3px rgba(30, 53, 35, 0.04), 0 1px 2px rgba(30, 53, 35, 0.03);
+  --shadow-md:   0 4px 20px -2px rgba(30, 53, 35, 0.06), 0 2px 6px -1px rgba(30, 53, 35, 0.03);
+  --shadow-lg:   0 16px 40px -4px rgba(30, 53, 35, 0.08), 0 4px 14px -2px rgba(30, 53, 35, 0.04);
+  --shadow-glow: 0 0 35px rgba(37, 60, 42, 0.10);
+
+  /* ── Radii & Transitions ── */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+

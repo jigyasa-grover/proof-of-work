@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jigyasa-grover.github.io/proof-of-work/sitemap.xml

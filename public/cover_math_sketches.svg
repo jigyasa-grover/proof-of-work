@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" height="100%" fill="none" stroke="#253C2A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Math & Machine Learning Sketched Watermarks from cover.png -->
+  
+  <!-- Top Left: Cross Entropy Loss L = -sum y log(y_hat) -->
+  <g opacity="0.12" transform="translate(80, 80)">
+    <text x="0" y="30" font-family="'Outfit', 'KaTeX_Main', serif" font-size="32" font-weight="500" fill="#253C2A" stroke="none">L = − ∑ y log(ŷ)</text>
+  </g>
+
+  <!-- Mid-Left: KL Divergence KL(P || Q) -->
+  <g opacity="0.10" transform="translate(60, 260)">
+    <text x="0" y="24" font-family="'Outfit', 'KaTeX_Main', serif" font-size="26" font-weight="500" fill="#253C2A" stroke="none">KL( P || Q )</text>
+  </g>
+
+  <!-- Far Left: 3D Isometric Convolution Tensor Cube -->
+  <g opacity="0.12" transform="translate(70, 360)">
+    <!-- Outer isometric box -->
+    <path d="M20 50 L70 20 L120 50 L70 80 Z" fill="rgba(154, 169, 130, 0.08)" stroke="#253C2A" stroke-width="1.4" />
+    <path d="M20 50 L20 110 L70 140 L70 80 Z" fill="none" stroke="#253C2A" stroke-width="1.4" />
+    <path d="M120 50 L120 110 L70 140 Z" fill="none" stroke="#253C2A" stroke-width="1.4" />
+    <!-- Slice layer -->
+    <path d="M20 75 L70 45 L120 75" stroke="#253C2A" stroke-width="1" stroke-dasharray="3 3" />
+    <text x="130" y="110" font-family="'JetBrains Mono', monospace" font-size="14" fill="#253C2A" stroke="none">c × h × w</text>
+  </g>
+
+  <!-- Bottom Left: Batch Tensor [B, C, H, W] -->
+  <g opacity="0.11" transform="translate(80, 680)">
+    <text x="0" y="30" font-family="'Outfit', 'KaTeX_Main', serif" font-size="34" font-weight="500" fill="#253C2A" stroke="none">[ B, C, H, W ]</text>
+  </g>
+
+  <!-- Top Right: Gradient Nabla Theta and [B, C, H, W] -->
+  <g opacity="0.11" transform="translate(1320, 70)">
+    <text x="0" y="32" font-family="'Outfit', 'KaTeX_Main', serif" font-size="38" font-weight="500" fill="#253C2A" stroke="none">∇ θ L</text>
+    <text x="120" y="30" font-family="'Outfit', 'KaTeX_Main', serif" font-size="24" font-weight="500" fill="#253C2A" stroke="none">[B, C, H, W]</text>
+  </g>
+
+  <!-- Mid Right: Attention Q K^T / sqrt(d) -->
+  <g opacity="0.12" transform="translate(1340, 240)">
+    <text x="0" y="24" font-family="'Outfit', 'KaTeX_Main', serif" font-size="24" font-weight="500" fill="#253C2A" stroke="none">QKᵀ / √d</text>
+  </g>
+
+  <!-- Far Right: Partial Derivative dL / dW -->
+  <g opacity="0.12" transform="translate(1360, 420)">
+    <text x="12" y="18" font-family="'Outfit', 'KaTeX_Main', serif" font-size="28" font-style="italic" fill="#253C2A" stroke="none">∂L</text>
+    <line x1="0" y1="26" x2="60" y2="26" stroke="#253C2A" stroke-width="1.8" />
+    <text x="8" y="54" font-family="'Outfit', 'KaTeX_Main', serif" font-size="28" font-style="italic" fill="#253C2A" stroke="none">∂W</text>
+  </g>
+
+  <!-- Bottom Center: Loss Convergence Curve -->
+  <g opacity="0.10" transform="translate(620, 680)">
+    <line x1="0" y1="100" x2="160" y2="100" stroke="#253C2A" stroke-width="1.2" />
+    <line x1="0" y1="100" x2="0" y2="10" stroke="#253C2A" stroke-width="1.2" />
+    <path d="M10 20 Q 40 85, 150 95" stroke="#253C2A" stroke-width="1.8" fill="none" />
+    <text x="40" y="125" font-family="'Outfit', 'KaTeX_Main', serif" font-size="18" fill="#253C2A" stroke="none">x ( QKᵀ / √d )</text>
+  </g>
+
+  <!-- Bottom Right: Regularization & Learning Rate -->
+  <g opacity="0.10" transform="translate(1280, 650)">
+    <text x="0" y="24" font-family="'Outfit', 'KaTeX_Main', serif" font-size="26" font-weight="500" fill="#253C2A" stroke="none">λ ‖W‖²</text>
+    <text x="0" y="60" font-family="'Outfit', 'KaTeX_Main', serif" font-size="22" font-weight="500" fill="#253C2A" stroke="none">lr = 1e-4</text>
+  </g>
+
+  <!-- Bottom Right 4-Point Star Motif (from cover.png) -->
+  <g opacity="0.85" transform="translate(1480, 780)">
+    <path d="M40 0 Q40 40 0 40 Q40 40 40 80 Q40 40 80 40 Q40 40 40 0 Z" fill="#2A422F" stroke="none" />
+  </g>
+</svg>
